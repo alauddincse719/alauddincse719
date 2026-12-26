@@ -214,5 +214,5 @@ Key Features
 ### 📫 Contact
 
 - LinkedIn: https://www.linkedin.com/in/mohammad-alauddin-43704578/
-- Portfolio: https://nurjahan-it.com/alauddin-profile/
+- Portfolio: https://nurjahan-it.com/alauddin-portfolio/
 - Email: alauddin1cse@gmail.com
